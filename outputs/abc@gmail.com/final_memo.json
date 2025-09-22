@@ -1,0 +1,25 @@
+{
+    "founder_profile": {
+        "background": "[Agent Builder] Extracted public data from linkedin.com",
+        "market_fit": "To be assessed"
+    },
+    "problem_market": {
+        "problem_description": "To be extracted from pitch deck/presentation",
+        "market_size": "To be estimated"
+    },
+    "competition_differentiators": {
+        "competition": "To be analyzed",
+        "differentiators": "To be analyzed"
+    },
+    "team_traction_financials": {
+        "team": "To be summarized",
+        "traction": "To be summarized",
+        "financials": "To be summarized"
+    },
+    "interview_responses": {
+        "response_0": "Yes",
+        "response_1": "We are unique",
+        "response_2": "very big",
+        "response_3": "no"
+    }
+}

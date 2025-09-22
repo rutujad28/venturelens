@@ -1,0 +1,6 @@
+{
+    "linkedin": "[Agent Builder] Extracted public data from venturelens.linkedin,.com",
+    "pdf": "[Vertex AI] Extracted text from PDF: venturelens_overview.pdf",
+    "ppt": "[Vertex AI] Extracted text from PPT: AI_Analyst_Systems_PitchDeck.pptx",
+    "voice": "[Vertex AI] Transcribed text from Audio: venturelens_overview.mp3"
+}

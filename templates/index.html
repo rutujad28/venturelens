@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VentureLens</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f9fafc;
+            color: #333;
+        }
+        .navbar {
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .hero {
+            background: linear-gradient(135deg, #007bff, #00c6ff);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            border-radius: 0 0 40px 40px;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-top: 15px;
+        }
+        .section {
+            padding: 60px 20px;
+        }
+        .section h2 {
+            margin-bottom: 20px;
+            font-weight: 600;
+            text-align: center;
+        }
+        .faq-item {
+            margin-bottom: 20px;
+        }
+        .faq-question {
+            cursor: pointer;
+        }
+        .footer {
+            background: #f1f1f1;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 1px solid #ddd;
+        }
+        .btn-primary, .btn-success {
+            border-radius: 25px;
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="/">VentureLens</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+                    <li class="nav-item"><a class="nav-link text-primary" href="{{ url_for('login') }}">Login</a></li>
+                    <li class="nav-item"><a class="nav-link text-success" href="{{ url_for('signup') }}">Sign Up</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Welcome to VentureLens 🚀</h1>
+            <p>Your AI-powered partner for Startup Evaluation, Analysis & Decision Making.</p>
+            <a href="{{ url_for('signup') }}" class="btn btn-success mt-3 me-2">Get Started</a>
+            <a href="{{ url_for('login') }}" class="btn btn-light mt-3">Login</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2>About VentureLens</h2>
+            <p class="text-center">
+                VentureLens helps investors and accelerators streamline startup evaluation. 
+                With AI-driven data extraction, mapping, scoring, and smart insights, 
+                we bring clarity to the founder journey and empower better investment decisions.
+            </p>
+            <div class="row text-center mt-4">
+                <div class="col-md-4">
+                    <h4>📊 Data Extraction</h4>
+                    <p>Upload pitch decks and instantly extract key insights about startups.</p>
+                </div>
+                <div class="col-md-4">
+                    <h4>🔍 Analysis & Mapping</h4>
+                    <p>AI-powered competitive mapping and market opportunity analysis.</p>
+                </div>
+                <div class="col-md-4">
+                    <h4>🤖 Wise Agent</h4>
+                    <p>AI chatbot that assists in founder calls with dynamic questions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section bg-light" id="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="accordion" id="faqAccordion">
+                <div class="accordion-item faq-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button faq-question" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                            What is VentureLens?
+                        </button>
+                    </h2>
+                    <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            VentureLens is an AI-driven platform to evaluate, score, and analyze startups efficiently.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item faq-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed faq-question" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                            How can I sign up?
+                        </button>
+                    </h2>
+                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Click the <strong>Sign Up</strong> button at the top right corner and create your account.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item faq-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed faq-question" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                            Who can use VentureLens?
+                        </button>
+                    </h2>
+                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Investors, accelerators, and founders looking for smarter startup evaluation.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>© 2025 VentureLens. All rights reserved.</p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
